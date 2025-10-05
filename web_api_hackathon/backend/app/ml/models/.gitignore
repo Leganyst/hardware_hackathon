@@ -1,0 +1,3 @@
+# Ignore heavy weight files - keep directory in repo only as a mount point.
+*
+!.gitignore
